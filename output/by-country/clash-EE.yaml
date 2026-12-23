@@ -45,13 +45,6 @@ proxies:
   skip-cert-verify: true
   servername: ''
 - name: 🇪🇪 EE 05 - xiaohe
-  type: ss
-  server: leviko-ee6815.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇪🇪 EE 06 - xiaohe
   type: vmess
   server: 158.173.197.6
   port: 11371
@@ -72,7 +65,6 @@ proxy-groups:
   - 🇪🇪 EE 03 - xiaohe
   - 🇪🇪 EE 04 - xiaohe
   - 🇪🇪 EE 05 - xiaohe
-  - 🇪🇪 EE 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -83,6 +75,5 @@ proxy-groups:
   - 🇪🇪 EE 03 - xiaohe
   - 🇪🇪 EE 04 - xiaohe
   - 🇪🇪 EE 05 - xiaohe
-  - 🇪🇪 EE 06 - xiaohe
 rules:
 - MATCH,PROXIES
